@@ -80,8 +80,8 @@ Berlin, Germany
 
 ## 📫 Connect
 
-- **LinkedIn:** [Add your LinkedIn profile URL]
-- **Email:** [Add your email]
+- **LinkedIn:** [https://www.linkedin.com/feed/]
+- **Email:** [prasadetikyala@gmail.com]
 
 ---
 
